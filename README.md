@@ -17,3 +17,9 @@ This project is a simple one-page website built using React and Vite.
 1. Install dependencies
 ```bash
 npm install
+
+## Start the developemnt server
+npm run dev -- --host
+
+## Local server access
+http://10.35.95.221:5173/
